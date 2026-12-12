@@ -1,6 +1,6 @@
 {
-  "selectedVersion": "0.7.19-alpha",
-  "latestVersion": "0.7.19-alpha",
+  "selectedVersion": "0.7.20-alpha",
+  "latestVersion": "0.7.20-alpha",
   "targetJavaVersion": 25,
   "targetVendor": "Azul Zulu",
   "javaPath": "C:\\Program Files\\Java\\jdk-25.0.4\\bin\\javaw.exe",
